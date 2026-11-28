@@ -148,6 +148,7 @@ def helper_index() -> list:
         Button("FAQ", "faq"),
         Button("Contact", "contact"),
         LineBreak(),
+        LineBreak(),
         HorizontalRule(),
     ]
 
