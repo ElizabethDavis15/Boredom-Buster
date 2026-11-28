@@ -233,16 +233,20 @@ def finder(state: State) -> Page:
         Row(
             Paragraph(" Mood:"),
             SelectBox("mood_input", ["Low", "Medium", "High"], state.selected_mood),
+            LineBreak(),
             Paragraph(" Budget:"),
             TextBox("budget_input", str(state.budget_max)),
+            LineBreak(),
             Paragraph(" Setting:"),
             SelectBox("group_input", ["Solo", "Group", "Both"], state.selected_group),
+            LineBreak(),
             Paragraph(" Location:"),
             SelectBox(
                 "location_input", 
                 ["At Home", "Indoor", "Outdoor"], 
                 state.selected_location
             ),
+            LineBreak(),
         ),
         Button("View Recommendations", "recommendation"),
     ]
@@ -301,21 +305,25 @@ def browse(state: State, loc_input: str = None, mood_inp: str = None, set_inp: s
                 ["All", "At Home", "Indoor", "Outdoor"], 
                 state.browse_location
             ),
+            LineBreak(),
             Paragraph("Mood:"),
             SelectBox(
                 "mood_inp", 
                 ["All", "Low", "Medium", "High"], 
                 state.browse_mood
             ),
+            LineBreak(),
             Paragraph("Setting:"),
             SelectBox(
                 "set_inp", 
                 ["All", "Solo", "Group"], 
                 state.browse_setting
             ),
+            LineBreak(),
             Paragraph("Cost:"),
             TextBox("cost_inp", str(state.browse_cost)),
         ),
+        LineBreak(),
         Button("Apply Filters", "browse"),
         Table(table_rows),
         Button("Back to Finder", "finder"),
