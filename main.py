@@ -230,7 +230,6 @@ def finder(state: State) -> Page:
     content = [
         *nav,
         Header("Personal Activity Finder", 2),
-        Row(
             Paragraph(" Mood:"),
             SelectBox("mood_input", ["Low", "Medium", "High"], state.selected_mood),
             LineBreak(),
@@ -247,7 +246,6 @@ def finder(state: State) -> Page:
                 state.selected_location
             ),
             LineBreak(),
-        ),
         Button("View Recommendations", "recommendation"),
     ]
     return Page(state, content)
@@ -298,7 +296,6 @@ def browse(state: State, loc_input: str = None, mood_inp: str = None, set_inp: s
         *nav,
         Header("Browse Activities", 2),
         Paragraph(f"Found {len(filtered_activities)} matching activities."),
-        Row(
             Paragraph("Location:"),
             SelectBox(
                 "loc_input", 
@@ -322,7 +319,6 @@ def browse(state: State, loc_input: str = None, mood_inp: str = None, set_inp: s
             LineBreak(),
             Paragraph("Cost:"),
             TextBox("cost_inp", str(state.browse_cost)),
-        ),
         LineBreak(),
         Button("Apply Filters", "browse"),
         Table(table_rows),
