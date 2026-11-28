@@ -3,7 +3,6 @@ from drafter import *
 from dataclasses import dataclass
 from random import sample, shuffle
 
-set_website_style("water")
 set_website_title("Boardom Buster")
 set_site_information(
     author="Elizabeth Davis",
