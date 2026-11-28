@@ -147,6 +147,7 @@ def helper_index() -> list:
         Button("Browse", "browse"),
         Button("FAQ", "faq"),
         Button("Contact", "contact"),
+        LineBreak(),
         HorizontalRule(),
     ]
 
@@ -200,6 +201,7 @@ def faq(state: State) -> Page:
     content = [
         *nav,
         Header("Frequently Asked Questions", 2),
+        LineBreak(),
         Header("Q1: Is this application completely free to use?", 4),
         Paragraph("A1: Yes, Boredom Buster is 100% free for exploring activities."),
         LineBreak(),
