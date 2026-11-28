@@ -199,16 +199,23 @@ def faq(state: State) -> Page:
     content = [
         *nav,
         Header("Frequently Asked Questions", 2),
-        Paragraph("Q1: Is this application completely free to use?"),
+        Header("Q1: Is this application completely free to use?", 4),
         Paragraph("A1: Yes, Boredom Buster is 100% free for exploring activities."),
-        Paragraph("Q2: How do I filter activities by my budget?"),
+        LineBreak(),
+        Header("Q2: How do I filter activities by my budget?", 4),
         Paragraph("A2: Use the Personal Activity Finder to type your maximum budget."),
-        Paragraph("Q3: Can I find activities to do with friends?"),
+        LineBreak(),
+        Header("Q3: Can I find activities to do with friends?", 4),
         Paragraph("A3: Yes, select 'Group' or 'Both' under the Social Setting option."),
-        Paragraph("Q4: Are all suggested activities suitable for beginners?"),
+        LineBreak(),
+        Header("Q4: Are all suggested activities suitable for beginners?", 4),
         Paragraph("A4: Absolutely! Most activities require no prior experience."),
-        Paragraph("Q5: How do I reset or change my preferences?"),
+        LineBreak(),
+        Header("Q5: How do I reset or change my preferences?", 4),
         Paragraph("A5: Simply go back to the Finder tab and update your selections."),
+        LineBreak(),
+        Header("Q6: When will new activities be updated or added to the app?", 4),
+        Paragraph("A6: New activities and categories are regularly reviewed and updated periodically to keep your options fresh."),
     ]
     return Page(state, content)
 
