@@ -160,7 +160,7 @@ def index(state: State) -> Page:
     nav = helper_index()
     content = [
         *nav,
-        Header("Welcome to Boredom Buster", 2),
+        Header("Welcome to Boredom Buster", 3),
         Paragraph("Discover new hobbies and overcome boredom."),
         Button("Get Started", "finder"),
     ]
@@ -174,7 +174,7 @@ def about(state: State) -> Page:
     nav = helper_index()
     content = [
         *nav,
-        Header("About Boredom Buster", 2),
+        Header("About Boredom Buster", 3),
         Paragraph("Helps users discover activities based on mood, budget, and setting."),
     ]
     return Page(state, content)
@@ -187,7 +187,7 @@ def contact(state: State) -> Page:
     nav = helper_index()
     content = [
         *nav,
-        Header("Contact Us", 2),
+        Header("Contact Us", 3),
         Paragraph("Have questions? Reach out to egdavis@udel.edu"),
     ]
     return Page(state, content)
@@ -200,7 +200,7 @@ def faq(state: State) -> Page:
     nav = helper_index()
     content = [
         *nav,
-        Header("Frequently Asked Questions", 2),
+        Header("Frequently Asked Questions", 3),
         LineBreak(),
         Header("Q1: Is this application completely free to use?", 4),
         Paragraph("A1: Yes, Boredom Buster is 100% free for exploring activities."),
