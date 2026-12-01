@@ -305,22 +305,28 @@ def browse(state: State, loc_input: str = None, mood_inp: str = None, set_inp: s
                 ),
             ),  
             LineBreak(),
-            Paragraph("Mood:"),
-            SelectBox(
-                "mood_inp", 
-                ["All", "Low", "Medium", "High"], 
-                state.browse_mood
+            Row( 
+                Paragraph("Mood:"),
+                SelectBox(
+                    "mood_inp", 
+                    ["All", "Low", "Medium", "High"], 
+                    state.browse_mood
+                ),
             ),
             LineBreak(),
-            Paragraph("Setting:"),
-            SelectBox(
-                "set_inp", 
-                ["All", "Solo", "Group"], 
-                state.browse_setting
+            Row(
+                Paragraph("Setting:"),
+                SelectBox(
+                    "set_inp", 
+                    ["All", "Solo", "Group"], 
+                    state.browse_setting
+                ),
             ),
             LineBreak(),
-            Paragraph("Cost:"),
-            TextBox("cost_inp", str(state.browse_cost)),
+            Row( 
+                Paragraph("Cost:"),
+                TextBox("cost_inp", str(state.browse_cost)),
+            ),
         LineBreak(),
         Button("Apply Filters", "browse"),
         Table(table_rows),
