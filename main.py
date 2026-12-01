@@ -296,7 +296,7 @@ def browse(state: State, loc_input: str = None, mood_inp: str = None, set_inp: s
         *nav,
         Header("Browse Activities", 2),
         Paragraph(f"Found {len(filtered_activities)} matching activities."),
-            row (
+            Row(
                 Paragraph("Location:"),
                 SelectBox(
                     "loc_input", 
