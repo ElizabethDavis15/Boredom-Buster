@@ -296,12 +296,14 @@ def browse(state: State, loc_input: str = None, mood_inp: str = None, set_inp: s
         *nav,
         Header("Browse Activities", 2),
         Paragraph(f"Found {len(filtered_activities)} matching activities."),
-            Paragraph("Location:"),
-            SelectBox(
-                "loc_input", 
-                ["All", "At Home", "Indoor", "Outdoor"], 
-                state.browse_location
-            ),
+            row (
+                Paragraph("Location:"),
+                SelectBox(
+                    "loc_input", 
+                    ["All", "At Home", "Indoor", "Outdoor"], 
+                    state.browse_location
+                ),
+            ),  
             LineBreak(),
             Paragraph("Mood:"),
             SelectBox(
