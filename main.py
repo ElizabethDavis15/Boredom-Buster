@@ -9,7 +9,7 @@ set_site_information(
     author="Elizabeth Davis",
     description="Discover new hobbies and overcome boredom.",
     sources="Thanks to the Drafter docs.",
-    planning=["Final Project 0_ Pick a Problem.pdf", "CS1 Final Project 1_Design.pdf,LLM Conversation.pdf",],
+    planning=["Final Project 0_ Pick a Problem.pdf", "CS1 Final Project 1_Design.pdf","Copy of CS1 Final Project 3_ Feedback.pdf", "LLM Conversation.pdf","CS1 Final Project 4_Update.pdf"],
     links=["https://github.com/ElizabethDavis15/Boredom-Buster"]
 )
 hide_debug_information()
